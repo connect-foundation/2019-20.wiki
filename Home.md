@@ -1,1 +1,26 @@
-Welcome to the 2019-20 wiki!
+# Project 48 🎁
+> 개인간 중고 거래 중계 플랫폼
+
+### 서비스 목적
+- 개인 간 거래에 있어서 상품의 품질, 상태, 가격에 있어 최적의 선택지를 제공한다
+- 간편한 UI, UX를 통해 연령, 장애여부, 성장배경과 상관 없이 서비스에 대한 동일한 거래 경험을 제공한다.
+
+### 서비스 기획서
+
+[📄내용 보기 ](https://drive.google.com/file/d/1X_qBnTBoAxi1XSd3Gls4VmPbutsIf2mJ/view?usp=sharing)
+
+### 책임자
+|이름 | 역할|
+|:--:|:--:|
+|이석재| ? |
+|여재환| ? |
+|고경표| ? |
+
+---
+## 데일리 스크럼
+|회차 | 날짜|
+|:--:|:--:|
+|1| [2019.11.05](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.05)|
+|2| [2019.11.06](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.06)|
+
+
