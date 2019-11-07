@@ -7,7 +7,10 @@
 
 ### 서비스 기획서
 
-[📄내용 보기 ](https://drive.google.com/file/d/1X_qBnTBoAxi1XSd3Gls4VmPbutsIf2mJ/view?usp=sharing)
+[📄1차 기획서 (2019.11.05) ](https://drive.google.com/file/d/1X_qBnTBoAxi1XSd3Gls4VmPbutsIf2mJ/view?usp=sharing)
+
+### 기능 목록 
+[📄1차 기능 목록 (2019.11.07) ](https://github.com/connect-foundation/2019-20/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
 
 ### 책임자
 |이름 | 역할|
