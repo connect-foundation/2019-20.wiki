@@ -16,16 +16,19 @@
 
 [📄2차 기능 목록 (2019.11.08) ](https://github.com/connect-foundation/2019-20/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D-2019.11.08)
 
+### 우리들의 규칙
+
+[🧾코드 컨밴션](https://github.com/connect-foundation/2019-20/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+[🔏그라운드 룰]()
+
+
 ### 피드백
 |날짜 | 주제|
 |:--:|:--:|
 |2019.11.06| [1차 마스터 미팅]()|
 |2019.11.08| [1차 기획 발표](https://github.com/connect-foundation/2019-20/wiki/1%EC%B0%A8-%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C-2019.11.08) |
 
-### 우리들의 규칙
-
-[🧾코드 컨밴션](https://github.com/connect-foundation/2019-20/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-[🔏그라운드 룰]()
 
 ### 책임자
 |이름 | 역할|
