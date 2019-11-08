@@ -12,7 +12,9 @@
 [🖥1차 화면 기획서 (2019.11.07) ](https://drive.google.com/open?id=13x6mQLQBBXIgj13zvmtxk3r1PvWh5U-67_6Pazxw6D0)
 
 ### 기능 목록 
-[📄1차 기능 목록 (2019.11.07) ](https://github.com/connect-foundation/2019-20/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
+[📄1차 기능 목록 (2019.11.07) ](https://github.com/connect-foundation/2019-20/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D-2019.11.07)
+
+[📄2차 기능 목록 (2019.11.08) ](https://github.com/connect-foundation/2019-20/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D-2019.11.08)
 
 ### 피드백
 |날짜 | 주제|
