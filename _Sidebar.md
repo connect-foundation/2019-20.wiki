@@ -1,8 +1,8 @@
 <details>
 <summary>기획서</summary>
 
-- [기획서](https://drive.google.com/file/d/1X_qBnTBoAxi1XSd3Gls4VmPbutsIf2mJ/view){: target="_blank"}
-- [화면 기획서](https://docs.google.com/presentation/d/1-zZ4OMOajq5A-CKQBSjk5JA1PgjfrUZLaLVO0mRbQ9E/edit?usp=sharing){: target="_blank"}
+- [기획서](https://drive.google.com/file/d/1X_qBnTBoAxi1XSd3Gls4VmPbutsIf2mJ/view)
+- [화면 기획서](https://docs.google.com/presentation/d/1-zZ4OMOajq5A-CKQBSjk5JA1PgjfrUZLaLVO0mRbQ9E/edit?usp=sharing)
 - [기능목록](https://github.com/connect-foundation/2019-20/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D-2019.11.08)
 
 </details>
@@ -30,7 +30,7 @@
 <details>
 <summary>회의록</summary>
 
-- [2019.11.11~](https://docs.google.com/document/d/1L2-_vv8KOxOEN-hh9GanoVrDKqyZdMmZzoaRxq57730/edit?usp=sharing){: target="_blank"}
-- [2019.10.28~](https://docs.google.com/document/d/1-h_q2nzE4lVL4e56fX2XJaGXfaYC43Du0Tu5Fy5Eo34/edit?usp=sharing){: target="_blank"}
+- [2019.11.11~](https://docs.google.com/document/d/1L2-_vv8KOxOEN-hh9GanoVrDKqyZdMmZzoaRxq57730/edit?usp=sharing)
+- [2019.10.28~](https://docs.google.com/document/d/1-h_q2nzE4lVL4e56fX2XJaGXfaYC43Du0Tu5Fy5Eo34/edit?usp=sharing)
 
 </details>
