@@ -36,3 +36,10 @@
 - [2019.10.28~](https://docs.google.com/document/d/1-h_q2nzE4lVL4e56fX2XJaGXfaYC43Du0Tu5Fy5Eo34/edit?usp=sharing)
 
 </details>
+
+<details>
+<summary>정리</summary>
+
+- [CI/CD](https://github.com/connect-foundation/2019-20/wiki/CI-CD-%EB%B9%84%EA%B5%90)
+
+</details>
