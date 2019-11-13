@@ -44,10 +44,33 @@
 ## 데일리 스크럼
 |회차 | 날짜 |회차 | 날짜|
 |:--:|:--:|:--:|:--:|
+|0|firstDay|5| [2019.11.11](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.11)|
 |1| [2019.11.05](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.05)|6| [2019.11.12](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.12)|
 |2| [2019.11.06](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.06)|7| [2019.11.13](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.13)|
-|3| [2019.11.07](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.07)|8|
-|4| [2019.11.08](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.08)|9|
-|5| [2019.11.11](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.11)|10|
+|3| [2019.11.07](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.07)|8|2019.11.14|
+|4| [2019.11.08](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.08)|9|2019.11.15|
 
+|회차 | 날짜 |회차 | 날짜|
+|:--:|:--:|:--:|:--:|
+|10|2019.11.18|15|2019.11.25|
+|11|2019.11.19|16|2019.11.26|
+|12|2019.11.20|17|2019.11.27|
+|13|2019.11.21|18|2019.11.28|
+|14|2019.11.22|19|2019.11.29|
+
+|회차 | 날짜 |회차 | 날짜|
+|:--:|:--:|:--:|:--:|
+|20|2019.12.02|25|2019.12.09|
+|21|2019.12.03|26|2019.12.10|
+|22|2019.12.04|27|2019.12.11|
+|23|2019.12.05|28|2019.12.12|
+|24|2019.12.06|29|2019.12.13|
+
+|회차 | 날짜 |회차 | 날짜|
+|:--:|:--:|:--:|:--:|
+|30|2019.12.16|||
+|31|2019.12.17|||
+|32|2019.12.18|||
+|33|2019.12.19|||
+|34|2019.12.20|||
 
