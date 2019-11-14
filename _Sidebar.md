@@ -45,5 +45,6 @@
 - [프로젝트 디렉토리 구조](https://github.com/connect-foundation/2019-20/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 - [Linter&Prettier](https://github.com/connect-foundation/2019-20/wiki/Linter&Prettier)
 - [husky: git 커밋 규칙 기계화](https://github.com/connect-foundation/2019-20/wiki/husky-%EC%BB%A4%EB%B0%8B-%EA%B7%9C%EC%B9%99-%EA%B8%B0%EA%B3%84%ED%99%94)
+- [Git 브랜치 이름 규칙](https://github.com/connect-foundation/2019-20/wiki/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%9D%B4%EB%A6%84-%EA%B7%9C%EC%B9%99)
 
 </details>
