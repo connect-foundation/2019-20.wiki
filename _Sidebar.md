@@ -39,9 +39,10 @@
 </details>
 
 <details>
-<summary>정리</summary>
+<summary>documents</summary>
 
 - [CI/CD](https://github.com/connect-foundation/2019-20/wiki/CI-CD-%EB%B9%84%EA%B5%90)
 - [프로젝트 디렉토리 구조](https://github.com/connect-foundation/2019-20/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
+- [Linter&Prettier](https://github.com/connect-foundation/2019-20/wiki/Linter&Prettier)
 
 </details>
