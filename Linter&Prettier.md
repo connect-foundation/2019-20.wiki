@@ -19,6 +19,8 @@ $ npm info "eslint-config-airbnb@latest" peerDependencies
 ```
 > CRA v2 기준 이미 설치되어 있음
 
+- 이후 yarn add -D eslint-config-airbnb
+
 3. ESLint의 세부 설정
 	- package.json의 eslintConfig 혹은 .eslintrc를 조작하여 설정 가능.
 
@@ -70,7 +72,7 @@ for react app
 	```
 6. eslint-config-prettier 적용
 	- prettier에서 관리하는 코드스타일의 ESLint 규칙 비활성화
-	- 루트디렉토리에서 $ yarn add eslint-config-prettier
+	- 루트디렉토리에서 $ yarn add -D eslint-config-prettier
 	- 루트 디렉토리의 package.json에 
 	```
 	"eslintConfig": {
