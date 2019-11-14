@@ -1,43 +1,3 @@
-# Master Class
-
-## TDD
-
-<img src="https://gmlwjd9405.github.io/images/agile-tdd/TDD_Global_Lifecycle.png">
-
-- 코드보다 test code를 먼저 짜는 것
-- 테스트 케이스를 잘 뽑아야함
-- 함수에서 뭘 구현할지, 함수가 무슨 역할인지 디자인이 되야 함
-- 코드의 품질을 우선적으로 고려하는 것
-- UI 테스트는 굉장히 어려운 일이다.
-- test double 공부해 볼 것을 추천
-- 스냅샷 테스트
-	- 이전의 테스트와 비교해서 다른 결과가 나올 때 warning
-- waitForElement : 비동기 기다리기 위해
-- 서버가 죽으면 테스트코드가 fail??
-	- 테스트코드를 짤 때는 서버 문제를 고려하지 않는다.
-	- fetch-mock과 같은 방식을 사용할 수 있다.
-	- E2E(End To End) 테스트도 필요하다.
-- 일단 테스트 코드를 짜보자
-- 익숙해지면 TDD 적용
-
-
-====
-PR
-====
-# Linter & Formatter(Prettier)
-
-## 
-
-## commit전과 배포한 뒤 Linter와 Formatter에 대한 검증을 진행
-
-- 해당사항은 husky에서 진행합니다.
-
-
-
-===
-After PR
-===
-
 # 세팅 방법
 
 ## 공통
@@ -133,15 +93,3 @@ for react app
 
 - 기본적으로 설정은 동일
 - 자동 적용은 ctrl+shift+A-Reformat with Prettier 검색 후 ctrl+s로 단축키 변경
-
-
-
-
-
-- Linter를 위하여 ESLint를 사용하고, Formatter를 위하여 Prettier를 사용합니다.
-- 각각의 팀원이 사용중인 IDE에서 Formatting을 자동적으로 적용하도록 하고, Linter에 대한 안내문구를 IDE 내부에서 보여주게 합니다.
-- 마지막으로, commit하기 전과 배포한 뒤 Linter와 Formatter에 대한 검증을 진행하게 됩니다.
-- ESLint의 스타일은 유명한 Airbnb 를 적용합니다.
-- 마지막으로, Express 와 React 앱에서 서로 다른 linter 규칙을 적용할 수 있도록 환경 설정이 필요합니다.
-- 테스트를 위한 환경설정도..?
-- pr후에 셋팅 방법 문서화
