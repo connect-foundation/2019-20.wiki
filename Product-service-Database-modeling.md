@@ -1,5 +1,7 @@
 # DB모델링
 
+![product](https://user-images.githubusercontent.com/38881005/69116602-51331900-0ad0-11ea-83fe-777f8b631e22.png)
+
 ## Products
 
 ## 저장구조 선택(MySQL Object Storage Engine) (version 8)
