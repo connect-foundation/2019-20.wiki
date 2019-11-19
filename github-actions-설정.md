@@ -36,25 +36,25 @@
 - 각 서버에는 다음과 같은 파일이 해당 계정의 home 디렉토리에 있어야 합니다.
   `deploy.sh`
 
-  ```bash
-  BRANCHNAME=$2
-  if [ ! -d $3 ]; then
-      git clone $1 -b $BRANCHNAME
-  fi
-  
-  cd $3
-  
-  SERVICENAME=apiserver
-  git pull
-  yarn
-  
-  check=$(pm2 list | grep -o $SERVICENAME)
-  if [ "$check" != "$SERVICENAME" ]; then
-      pm2 start ./bin/www --name $SERVICENAME
-  else
-      pm2 restart $SERVICENAME
-  fi
-  ```
+```bash
+URL=$1
+BRANCHNAME=$2
+GITHUB_REPOSITORY=$3
+FOLDER=$(echo $GITHUB_REPOSITORY#*/)
+WORKSPACE=$(echo $BRANCHNAME#*/)
+if [ ! -d $GITHUB_REPOSITORY ]; then
+    git clone $URL -b $BRANCHNAME
+fi
+
+cd ./$FOLDER
+git pull
+
+cd ./$WORKSPACE
+
+if [ ! -e "run.sh "]; then
+    ./run.sh
+fi
+```
 
 - 각각의 인자는 git 저장소 주소, 브랜치 명, clone했을 때 생성되는 폴더명입니다.
 
@@ -64,7 +64,7 @@
 
   - `chmod +x ./deploy.sh`
 
-- docker 사용시 docker image/container를 통해 동작하므로 이 과정은 추후 생략될 수 있지만, 현재 상태에서는 다음 패키지를 설치해야합니다.
+- 이후 서버동작에 필요한 스크립트는 임의로 run.sh 스크립트에 작성하시면됩니다. (실행권한 필요)
 
   - node.js 10.x
 
