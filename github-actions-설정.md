@@ -51,7 +51,7 @@ git pull
 
 cd ./$WORKSPACE
 
-if [ ! -e "run.sh "]; then
+if [ ! -e "run.sh"]; then
     ./run.sh
 fi
 ```
