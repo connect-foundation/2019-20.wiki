@@ -40,19 +40,22 @@
 URL=$1
 BRANCHNAME=$2
 GITHUB_REPOSITORY=$3
-FOLDER=$(echo $GITHUB_REPOSITORY#*/)
-WORKSPACE=$(echo $BRANCHNAME#*/)
-if [ ! -d $GITHUB_REPOSITORY ]; then
+FOLDER=$(echo ${GITHUB_REPOSITORY#*/})
+WORKSPACE=$(echo ${BRANCHNAME%-api/master})
+if [ -d $GITHUB_REPOSITORY ]; then
     git clone $URL -b $BRANCHNAME
 fi
 
 cd ./$FOLDER
 git pull
 
-cd ./$WORKSPACE
+cd ./apis/$WORKSPACE
 
-if [ ! -e "run.sh"]; then
+if [ -x "run.sh" ]; then
     ./run.sh
+else
+    echo no server start setting file
+    exit 1
 fi
 ```
 
