@@ -42,12 +42,16 @@ BRANCHNAME=$2
 GITHUB_REPOSITORY=$3
 FOLDER=$(echo ${GITHUB_REPOSITORY#*/})
 WORKSPACE=$(echo ${BRANCHNAME%-api/master})
-if [ -d $GITHUB_REPOSITORY ]; then
+if [ ! -d $GITHUB_REPOSITORY ]; then
     git clone $URL -b $BRANCHNAME
 fi
 
 cd ./$FOLDER
 git pull
+
+if [ -e "../.env" ]; then
+    mv ../.env ./apis/$WORKSPACE
+fi
 
 cd ./apis/$WORKSPACE
 
