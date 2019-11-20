@@ -16,7 +16,7 @@
 
   ![Secrect 설정 예시](https://user-images.githubusercontent.com/38881005/68908918-10659800-0790-11ea-94e3-e2422d71f69a.JPG)
 
-- 각 branch 별 가장 최상위 디렉토리에 'hostinfo' 파일이 있어야 합니다.
+- 각 branch의 작업 폴더별 가장 최상위 디렉토리에 'hostinfo' 파일이 있어야 합니다.
 
   - hostfile에는 Secrets에 등록된 Secret name 정보만 입력합니다.
 
