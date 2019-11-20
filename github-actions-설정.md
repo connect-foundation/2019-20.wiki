@@ -84,6 +84,44 @@ fi
 
   - yarn
 
+- 서버 초기 스크립트
+```bash
+#!/bin/bash
+
+curl -sL https://deb.nodesource.com/setup_10.x | bash -
+apt -y install nodejs
+npm install -g yarn
+
+cat << 'EOF' > ~/deploy.sh
+URL=$1
+BRANCHNAME=$2
+GITHUB_REPOSITORY=$3
+FOLDER=$(echo ${GITHUB_REPOSITORY#*/})
+WORKSPACE=$(echo ${BRANCHNAME%-api/master})
+if [ ! -d $GITHUB_REPOSITORY ]; then
+    git clone $URL -b $BRANCHNAME
+fi
+
+cd ./$FOLDER
+git pull
+
+if [ -e "../.env" ]; then
+    mv ../.env ./apis/$WORKSPACE
+fi
+
+cd ./apis/$WORKSPACE
+
+if [ -x "run.sh" ]; then
+    ./run.sh
+else
+    echo no server start setting file
+    exit 1
+fi
+EOF
+
+chmod +x ~/deploy.sh
+```
+
 ### client(react)
 
 - react는 Objecst Storage 를 이용하여 사용하므로 server와는 다른 설정이 필요합니다.
