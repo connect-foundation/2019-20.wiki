@@ -36,6 +36,7 @@
 <details>
 <summary>회의록</summary>
 
+- [3주차](https://docs.google.com/document/d/1p9n4Qaan6yKatld8gPLSK3GHYOZE7NtQKQEA9AepwrY/edit?usp=sharing)
 - [2주차](https://github.com/connect-foundation/2019-20/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2019.11.15)
 - [1주차](https://docs.google.com/document/d/1L2-_vv8KOxOEN-hh9GanoVrDKqyZdMmZzoaRxq57730/edit?usp=sharing)
 - [0주차](https://docs.google.com/document/d/1-h_q2nzE4lVL4e56fX2XJaGXfaYC43Du0Tu5Fy5Eo34/edit?usp=sharing)
