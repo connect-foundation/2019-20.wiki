@@ -53,5 +53,5 @@
 - [husky: git 커밋 규칙 기계화](https://github.com/connect-foundation/2019-20/wiki/husky-%EC%BB%A4%EB%B0%8B-%EA%B7%9C%EC%B9%99-%EA%B8%B0%EA%B3%84%ED%99%94)
 - [Git 브랜치 이름 규칙](https://github.com/connect-foundation/2019-20/wiki/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%9D%B4%EB%A6%84-%EA%B7%9C%EC%B9%99)
 - [Product service Database modeling](https://github.com/connect-foundation/2019-20/wiki/Product-service-Database-modeling)
-
+- [MongoDB초기설정](https://github.com/connect-foundation/2019-20/wiki/MongoDB-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
 </details>
