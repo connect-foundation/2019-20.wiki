@@ -15,7 +15,7 @@
 | zipCode  | string | 우편번호                                                     |
 | price    | array  | 가격 범위 (시작,끝) ex: price=1,2 (1원 이상 2원 이하)        |
 | status   | string | 거래 상태 ex: status=거래중,대기 (사용가능한 몰고은 currentStatus 참조 (비공개 제외가능)) |
-| order    | array  | 정렬순서 '-' 접미사가 있는경우 내림차순 정렬                 |
+| order    | array  | 정렬순서 '-' 접두사가 있는경우 내림차순 정렬                 |
 
 ### Category
 
