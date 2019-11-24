@@ -42,13 +42,15 @@ db.createUser({
 ### 한번에 생성하기
 
 ```bash
-docker run -d -p 27071:27071 --name mongodb \
-    -e MONGO_INITDB_ROOT_USERNAME=아이디 \
-    -e MONGO_INITDB_ROOT_PASSWORD=패스워드 \
-    mongo
+docker run -d -p 27017:27017 --name mongodb \
+    -e MONGO_INITDB_ROOT_USERNAME=test \
+    -e MONGO_INITDB_ROOT_PASSWORD=test48132. \
+    mongo --auth --bind_ip 0.0.0.0
 ```
-
-기타 설정 항목은 ' https://hub.docker.com/_/mongo ' 참조
+ - 기타 설정 항목은 ' https://hub.docker.com/_/mongo ' 참조
+ - bind_ip 외부 접속관련 설정
+ - --auth 인증관련 설정
+ - 외부에서 접속하기 username:password@host:port/dbanme?authSource=admin
 
 #### 일반 유저 생성
 
