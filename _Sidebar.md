@@ -30,6 +30,10 @@
 - [2019.11.15](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.15)
 - [2019.11.18](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.18)
 - [2019.11.19](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.19)
+- [2019.11.20](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.20)
+- [2019.11.21](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.21)
+- [2019.11.22](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.22)
+- [2019.11.25](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.11.25)
 </details>
 
 
