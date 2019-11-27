@@ -112,6 +112,7 @@ fi
 cd ./apis/$WORKSPACE
 
 if [ -x "run.sh" ]; then
+    chmod +x run.sh
     ./run.sh
 else
     echo no server start setting file
