@@ -148,8 +148,12 @@
 	- 카테고리
 
 > reference
+
 > [ref1](https://www.elastic.co/guide/kr/elasticsearch/reference/current/gs-basic-concepts.html)
 > 한글 번역 내용으로 5버전 기준이다. deprecated 된 내용도 섞여있다.
+
 > [ref2](https://victorydntmd.tistory.com/308)
+
 > [ref3](https://medium.com/@AIMDekTech/what-is-elasticsearch-why-elasticsearch-advantages-of-elasticsearch-47b81b549f4d)
+
 > [ref4](https://marutitech.com/elasticsearch-can-helpful-business/) 
