@@ -111,8 +111,8 @@
 	- 책 맨 뒤에 키워드마다 찾아볼 수 있도록 찾아보기가 inverted index
 - Elasticsearch는 텍스트를 파싱해서 검색어 사전을 만든 다음에 inverted index 방식으로 텍스트를 저장한다.
 
-> "Lorem Ipsum is simply dummy text of the printing and typesetting industry"
-> ex) 이 문장을 모두 파싱해서 각 단어들( Lorem, Ipsum, is, simply .... )을 저장하고,
+> ex) "Lorem Ipsum is simply dummy text of the printing and typesetting industry"
+> 이 문장을 모두 파싱해서 각 단어들( Lorem, Ipsum, is, simply .... )을 저장하고,
 > 대문자는 소문자 처리하고, 유사어도 체크하고... 등의 작업을 통해 텍스트를 저장.
 > 때문에 RDBMS보다 전문검색( Full Text Search )에 빠른 성능을 보인다.
 
