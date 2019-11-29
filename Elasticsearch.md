@@ -8,7 +8,7 @@
 - 일반적으로 검색엔진이라고 알려졌다. 하지만 공식문서에도 언급되었고 일종의 NoSQL이라고 봐도 무방하다.
 	- 하지만 7.0.0 이후 타입의 개념이 deprecated 되며 이전의 index = Database, type=Table, document=tuple 이라고 공식문서상 제시되었던 내용도 공식적으로 취소한다고 선언되었다.
 	- [이유](https://www.elastic.co/guide/en/elasticsearch/reference/current/removal-of-types.html)는 일반 DB에서와 같이 테이블간 완전한 독립이 보장이 안된다고 한다.
-- 또 다른 말로는 하나의 DB이자 하나의 거대한 Hash Table 로 볼 수도 있다고 한다.
+- 또 다른 말로는 하나의 DB이자 하나의 거대한 Hash Table처럼 볼 수도 있다고 한다.(사실은 해시랑은 상관 없다.)
 - [How would you describe elastic search](https://www.youtube.com/watch?v=sKnkQSec1U0)
 	- 아직 elasticsearch를 0.1% 정도 이해한 입장인 나와 아마도 꽤나 elasticsearch를 잘 알고 이해하고 익숙한(그러니까 인터뷰 하겠지?) 사람들의 의견이 거의 차이가 없는 것 같다.
 	- 그냥 쓰기 편하고 엄청난 성능의 DB 이정도로 정리되는 것 같았다.
@@ -105,16 +105,36 @@
 
 #### 역색인(inverted index)
 
+- 어떠한 키워드가 주어졌을때에, 어떠한 문서에서 나타났는지를 알려주는 자료구조
+- index가 문서들에서 키워드를 뽑아내는 과정이라면 역색인은 어떠한 키워드에대해 요청(찾아달라고)이 들어왔을때 그 뽑아낸 키워드들을 바탕으로 그 키워드가 포함된 문서를 찾아내는 것이다.
 - Elasticsearch가 빠른 이유
+	- 전문검색에 적합
+	- 개발에 용이
+	- 검색시스템에 있어 가장 인기있고 관련자료도 많으며 성능 좋은 기술
 - index와 inverted index의 차이
 	- 책에서 맨 앞에 볼 수 있는 목차가 index
 	- 책 맨 뒤에 키워드마다 찾아볼 수 있도록 찾아보기가 inverted index
 - Elasticsearch는 텍스트를 파싱해서 검색어 사전을 만든 다음에 inverted index 방식으로 텍스트를 저장한다.
 
-> ex) "Lorem Ipsum is simply dummy text of the printing and typesetting industry"
-> 이 문장을 모두 파싱해서 각 단어들( Lorem, Ipsum, is, simply .... )을 저장하고,
+> "Lorem Ipsum is simply dummy text of the printing and typesetting industry"
+> ex) 이 문장을 모두 파싱해서 각 단어들( Lorem, Ipsum, is, simply .... )을 저장하고,
 > 대문자는 소문자 처리하고, 유사어도 체크하고... 등의 작업을 통해 텍스트를 저장.
 > 때문에 RDBMS보다 전문검색( Full Text Search )에 빠른 성능을 보인다.
+
+##### 역색인 구축의 과정
+
+1. 원문에서 색인어를 추출한다. { (docid, tokenid, kwd) }
+2. 원문에서 각 문서당 색인어수를 센다. { (docid, kwd count) }
+3. 키워드 순서로 정렬한다. { (kwd, docid, tokenid) }
+4. 키워드당 역색인 벡터를 만든다. ( Lexicon, Posting )
+5. 역색인 벡터를 압축한다.
+6. 키워드당 검색 순위를 미리 만든다.
+7. Lexicon을 Hashing, Btree, TRIE등의 자료구조로 색인한다.
+8. 키워드가 요청되면 열심히 찾는다.
+
+
+[ref]: (https://giyatto.tistory.com/2)
+
 
 ## Why Elasticsearch
 
@@ -148,12 +168,8 @@
 	- 카테고리
 
 > reference
-
 > [ref1](https://www.elastic.co/guide/kr/elasticsearch/reference/current/gs-basic-concepts.html)
 > 한글 번역 내용으로 5버전 기준이다. deprecated 된 내용도 섞여있다.
-
 > [ref2](https://victorydntmd.tistory.com/308)
-
 > [ref3](https://medium.com/@AIMDekTech/what-is-elasticsearch-why-elasticsearch-advantages-of-elasticsearch-47b81b549f4d)
-
 > [ref4](https://marutitech.com/elasticsearch-can-helpful-business/) 
