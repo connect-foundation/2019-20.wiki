@@ -43,6 +43,7 @@
 <details>
 <summary>회의록</summary>
 
+- [5주차](https://docs.google.com/document/d/1hdJPfPkBWNEvy0E_ho5CMKgNz6h0nAsk_h98DM4rEww/edit?usp=sharing)
 - [3주차](https://docs.google.com/document/d/1p9n4Qaan6yKatld8gPLSK3GHYOZE7NtQKQEA9AepwrY/edit?usp=sharing)
 - [2주차](https://github.com/connect-foundation/2019-20/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2019.11.15)
 - [1주차](https://docs.google.com/document/d/1L2-_vv8KOxOEN-hh9GanoVrDKqyZdMmZzoaRxq57730/edit?usp=sharing)
