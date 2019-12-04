@@ -63,13 +63,6 @@ client와 server에서 코드 몇줄을 작성하면, connection이 된 client �
 
 # Socket.IO 삽질기 2
 
-부스트 캠프 프로젝트 중에 채팅 기능을 구현해야 했고, 그 기술로 웹소켓을 선정하였다. 
-개인적으로 두가지 후보를 고민하였는데, 하나는 AWS의 api gateway에서 제공하는 websocket이고, 다른 하나는 socket.io였다. 
-
-전자는 서버리스라는 매력 때문에 사용해보고 싶었고, 후자는 Node를 사용하는 현 상황에서 적합해 보였다. 
-
-결국 Socket.IO를 사용하게 되었고, 그 과정에서 개인적으로 느낀점들을 적어본다. 
-
 ## Socket.IO에서 namespace와 room의 차이
 
 처음에 들었던 느낌은, namespace라는 prefix와 같은 것이 존재하고, 그 내부에 room을 둘 수 있는 구조라 생각했엇다. 
