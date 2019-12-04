@@ -68,4 +68,5 @@
 - [환경변수 저장](https://github.com/connect-foundation/2019-20/wiki/%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%A0%80%EC%9E%A5)
 - [elasticsearch](https://github.com/connect-foundation/2019-20/wiki/Elasticsearch)
 - [라이브러리 선택 고려할 사항](https://github.com/connect-foundation/2019-20/wiki/%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%84%A0%ED%83%9D-%ED%95%A0%EB%95%8C-%EA%B3%A0%EB%A0%A4%ED%95%A0-%EC%82%AC%ED%95%AD)
+- [채팅 & Socket.IO 고민의 흔적들](https://github.com/connect-foundation/2019-20/wiki/Socket.IO-%EA%B3%A0%EB%AF%BC%EC%9D%98-%ED%9D%94%EC%A0%81%EB%93%A4)
 </details>
