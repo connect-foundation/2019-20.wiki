@@ -10,7 +10,7 @@
 
 ### JWT
 
-- <Header>.<Payload>.<Signature>
+> 'Header'.'Payload'.'Signature'
 
 #### Header
 
@@ -49,7 +49,7 @@
 
 ### JWT 저장 위치
 
-- 일반적으로 JWT는 쿠키 혹은 webStorage에 저장합니다.
+- 일반적으로 JWT는 쿠키 혹은 webStorage에 저장합니다. 다음과 같은 이유에서 우리는 Cookie에 저장하는 것으로 결정했습니다.
 
 #### webStorage
 
@@ -69,6 +69,7 @@
 	 - 이 함수를 통한 요청이 아닐 경우에는 인증을 거부(토큰에 특정 해쉬 값을 추가해서 발송하는 식 등) 
 	2. HTTP 헤더를 분석해서 막는 방법
 	 - HTTP 헤더에 있는 Referer 와 Origin 값을 통해서 엉뚱한 곳에서 요청이 날아 왔다면 이를 거부할 수 있다.
+
 
 [ref1](https://lazyhoneyant.tistory.com/7)
 [ref2](https://jwt.io/introduction/)
