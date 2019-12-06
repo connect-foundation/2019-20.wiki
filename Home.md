@@ -64,7 +64,7 @@
 |21|[2019.12.03](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.12.03)|26|2019.12.10|
 |22|[2019.12.04](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.12.04)|27|2019.12.11|
 |23|[2019.12.05](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.12.05)|28|2019.12.12|
-|24|2019.12.06|29|2019.12.13|
+|24|[2019.12.06](https://github.com/connect-foundation/2019-20/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC-2019.12.06)|29|2019.12.13|
 
 |회차 | 날짜 |회차 | 날짜|
 |:--:|:--:|:--:|:--:|
