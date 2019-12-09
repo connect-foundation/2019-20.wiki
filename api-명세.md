@@ -1,4 +1,4 @@
-# API 명세 (임시)
+# API 명세
 
 ## 상품 조회
 
@@ -6,16 +6,17 @@
 
 ### Request(query)
 
-| 필드     | type   | 내용                                                         |
-| -------- | ------ | ------------------------------------------------------------ |
-| keyword  | string | 검색어(정규식)                                               |
-| page     | number | 페이지네이션 ( 1페이지, 2페이지...)                          |
-| limits   | number | 한 페이지에 보여줄 리스트의 갯수(기본 10, 현재 최댓값 제한 없음) |
-| category | array  | 제외할 카테고리명들(,로 구분) ex: category=여성의류,전자기기 (사용가능한 목록은 하단 참조) |
-| zipCode  | string | 우편번호                                                     |
-| price    | array  | 가격 범위 (시작,끝) ex: price=1,2 (1원 이상 2원 이하)        |
-| status   | string | 거래 상태 ex: status=거래중,대기 (사용가능한 몰고은 currentStatus 참조 (비공개 제외가능)) |
-| order    | array  | 정렬순서 '-' 접두사가 있는경우 내림차순 정렬                 |
+| 필드        | type   | 내용                                                         |
+| ----------- | ------ | ------------------------------------------------------------ |
+| keyword     | string | 검색어(정규식)                                               |
+| page        | number | 페이지네이션 ( 1페이지, 2페이지...)                          |
+| limits      | number | 한 페이지에 보여줄 리스트의 갯수(기본 10, 현재 최댓값 제한 없음) |
+| category    | array  | 포함할 카테고리명들(,로 구분) ex: category=여성의류,전자기기 (사용가능한 목록은 하단 참조) |
+| coordinates | string | 위도, 경도 값 ex)coordinates=37.774550925981245,128.91975687730707 |
+| distance    | number | 현재 위치로부터의 거리범위/km단위 "coordinates사용시 필수항목"<br />ex)distance=1 |
+| price       | array  | 가격 범위 (시작,끝) ex: price=1,2 (1원 이상 2원 이하)        |
+| status      | string | 거래 상태 ex: status=거래중,대기 (사용가능한 몰고은 currentStatus 참조 (비공개 제외가능)) |
+| order       | array  | 정렬순서 '-' 접두사가 있는경우 내림차순 정렬                 |
 
 ### Category
 
