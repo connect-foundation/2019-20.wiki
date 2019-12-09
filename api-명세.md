@@ -44,3 +44,7 @@
 ## 상품 삭제
 
 - url: products/:id
+
+## 카테고리 조회
+
+- url: info/category
